@@ -1,2 +1,2 @@
 # Agile-Team-Project
-mini project for agile process
+mini project for agile practical
